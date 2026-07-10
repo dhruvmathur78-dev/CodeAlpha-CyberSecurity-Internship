@@ -62,7 +62,6 @@ Task2_Phishing_Awareness/
 
 | File | Description |
 |------|-------------|
-| 
 | Phishing_Awareness_Training.pdf | PDF version of the presentation |
 | README.md | Project documentation |
 | references.md | References used while creating the presentation |
